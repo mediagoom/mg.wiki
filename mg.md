@@ -2,7 +2,7 @@
 
 [Getting mg](#getting mg)
 
-[Building mg](#building mg)
+[Building mg](./build)
 
 ### Getting mg
 
