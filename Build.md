@@ -12,5 +12,9 @@ or execute `git clone https://github.com/mediagoom/mg.git` and then `git submodu
 If you are in windows the following instruction will assume you are using powershell as your shell.
 First check gyp is available. In windows type `get-command gyp' and in bash 'which gyp'. If gyp is not available you have to install it. TODO: point to gyp installation info.
 
-Run: `gyp mgtest.gyp --depth 0 -Duv_library=static_library "-Dtarget_arch=ia32" -I../deps/libuv/common.gypi`
+Change folder to `cd ./mg/test`.
+
+In *windows* run : `gyp mgtest.gyp --depth 0 -Duv_library=static_library "-Dtarget_arch=ia32" -I../deps/libuv/common.gypi`
+
+In *linux* run : `gyp mgtest.gyp --depth=. -Duv_library=static_library "-Dtarget_arch=x64" -I../deps/libuv/common.gypi`
 
