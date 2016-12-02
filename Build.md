@@ -14,7 +14,23 @@ First check gyp is available. In windows type `get-command gyp' and in bash 'whi
 
 Change folder to `cd ./mg/test`.
 
-In *windows* run : `gyp mgtest.gyp --depth 0 -Duv_library=static_library "-Dtarget_arch=ia32" -I../deps/libuv/common.gypi`
-
-In *linux* run : `gyp mgtest.gyp --depth=. -Duv_library=static_library "-Dtarget_arch=x64" -I../deps/libuv/common.gypi`
+### Linux Build
+In *linux* in the mg/test folder run :
+```bash
+gyp mgtest.gyp --depth=. -Duv_library=static_library "-Dtarget_arch=x64" -I../deps/libuv/common.gypi
+```
+If gyp finish without error run:
+`make`
+When make end you could run some validation test with:
+```bash
+env srcdir="$(pwd)" out/Release/mgtest
+```
+### Window Build
+In *window* in the mg\test folder run :
+```powershell
+gyp mgtest.gyp --depth 0 -Duv_library=static_library "-Dtarget_arch=ia32" -I../deps/libuv/common.gypi`
+#then
+msbuild /p:Configuration=Release
+```
+When msbuild finish you could run some validation test with: `.\mgtest.ps1`
 
