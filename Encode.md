@@ -34,11 +34,12 @@ You can use this function to simplify the encoding and setting the file path of 
 function encode()
 {
 
-ffmpeg -i "$2" -vf "scale=w=$4:h=$5" -codec:v libx264 -profile:v high -level 31 -b:v "${3}k" \
--r 25 -g 50 -sc_threshold 0 -minrate "${3}k" -maxrate "${3}k" -bufsize "${3}k" -x264opts ratetol=0.1 \
+ffmpeg -i "$2" -vf "scale=w=$4:h=$5" -codec:v libx264 \
+-profile:v high -level 31 -b:v "${3}k" \
+-r 25 -g 50 -sc_threshold 0 -minrate "${3}k" \
+-maxrate "${3}k" -bufsize "${3}k" -x264opts ratetol=0.1 \
 -b:a 96k -codec:a aac -profile:a aac_low -ar 44100 -ac 2 -strict -2 \
  "$1_$6x$7_h264-$5Kb_aac-lc.mp4"
-
 }
 
 f=[path to file to encode] 
@@ -50,10 +51,12 @@ f=[path to file to encode]
 function encode($n, $f, $k, $w=1280, $h=720)
 {
 
-ffmpeg -i "$f" -vf "scale=w=$($w):h=$($h)" -codec:v libx264 -profile:v high -level 31 -b:v "$($k)k" `
--r 25 -g 50 -sc_threshold 0 -minrate "$($k)k" -maxrate "$($k)k" -bufsize "$($k * 1)k" `
+ffmpeg -i "$f" -vf "scale=w=$($w):h=$($h)" -codec:v libx264 `
+-profile:v high -level 31 -b:v "$($k)k" `
+-r 25 -g 50 -sc_threshold 0 -minrate "$($k)k" -maxrate "$($k)k" `
+-bufsize "$($k * 1)k" `
  -x264opts ratetol=0.1 -b:a 96k -codec:a aac `
--profile:a aac_low -ar 44100 -ac 2 `
+-profile:a aac_low -ar 44100 -ac 2 -strict -2 `
 "$($n)_$($w)x$($h)_h264-$($k)Kb_aac-lc.mp4"
 }
 
