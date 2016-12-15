@@ -73,4 +73,4 @@ encode "test" $f 2000 1280 720
 encode "test" $f 3500 1024 576
 ```
 
-Once you have your 6 file you can generate the dash segments using **mg**.
+Once you have your 6 file you can [generate the dash segments using **mg**](./package).
