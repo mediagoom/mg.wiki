@@ -27,3 +27,47 @@ In the above command this are the parameter used and their explanation:
  * *-codec* this the codec. You should mainly use **libx264** and **aac**.
  * *-profile* and *-level* this is the h264 profile. For maximum compatibility use **high**.
  * *-b:v* this is the video bit rate. You should change this parameter together with the video size for each output file. 
+
+You can use this function to simplify the encoding and setting the file path of the source:
+### Bash
+```bash
+function encode()
+{
+
+ffmpeg -i "$2" -vf "scale=w=$4:h=$5" -codec:v libx264 -profile:v high -level 31 -b:v "${3}k" \
+-r 25 -g 50 -sc_threshold 0 -minrate "${3}k" -maxrate "${3}k" -bufsize "${3}k" -x264opts ratetol=0.1 \
+-b:a 96k -codec:a aac -profile:a aac_low -ar 44100 -ac 2 -strict -2 \
+ "$1_$6x$7_h264-$5Kb_aac-lc.mp4"
+
+}
+
+f=[path to file to encode] 
+```
+
+###Powershell
+```powershell
+
+function encode($n, $f, $k, $w=1280, $h=720)
+{
+
+ffmpeg -i "$f" -vf "scale=w=$($w):h=$($h)" -codec:v libx264 -profile:v high -level 31 -b:v "$($k)k" `
+-r 25 -g 50 -sc_threshold 0 -minrate "$($k)k" -maxrate "$($k)k" -bufsize "$($k * 1)k" `
+ -x264opts ratetol=0.1 -b:a 96k -codec:a aac `
+-profile:a aac_low -ar 44100 -ac 2 `
+"$($n)_$($w)x$($h)_h264-$($k)Kb_aac-lc.mp4"
+}
+
+$f=[path to file to encode] 
+```
+
+With the function defined to produce 6 bitrates you just run:
+```bash
+encode "test" $f 120 256 144
+encode "test" $f 320 512 288
+encode "test" $f 750 1024 576
+encode "test" $f 1200 1280 720
+encode "test" $f 2000 1280 720
+encode "test" $f 3500 1024 576
+```
+
+Once you have your 6 file you can generate the dash segments using **mg**.
