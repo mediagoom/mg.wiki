@@ -24,5 +24,6 @@ In the above command this are the parameter used and their explanation:
 
  * *-i* This is the input file you want to convert. 
  * *-vf* with this parameter you define the output size of your file. You should decrease the output size while you decrease the bitrate.
- * *-codec* this the codec. You should mainly use libx264 and aac.
- * *-profile* this is the h264 profile. For maximum compatibility use high.
+ * *-codec* this the codec. You should mainly use **libx264** and **aac**.
+ * *-profile* and *-level* this is the h264 profile. For maximum compatibility use **high**.
+ * *-b:v* this is the video bit rate. You should change this parameter together with the video size for each output file. 
