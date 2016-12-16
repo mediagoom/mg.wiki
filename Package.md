@@ -41,7 +41,7 @@ mg -k:dash -o:./dash \
 -j:./test_512x288_h264-320Kb_aac-lc.mp4 -b:320
 ```
 
-**Powershell
+**Powershell**
 ```powershell
 mkdir dash
 mg -k:dash -o:./dash \
@@ -52,6 +52,8 @@ mg -k:dash -o:./dash \
 -j:./test_256x144_h264-120Kb_aac-lc.mp4 -b:120 `
 -j:./test_512x288_h264-320Kb_aac-lc.mp4 -b:320
 ```
+
+Once you have your directory with *mpeg-dash* segment you can [publish](./serve) then in a Web Server.
 
 
 
