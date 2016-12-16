@@ -1,0 +1,1 @@
+Once you have created your directory containing [mpeg-dash segments](./package) you can publish it in a Web Server.
