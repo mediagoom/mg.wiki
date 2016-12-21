@@ -16,6 +16,19 @@ Instead of an * you can but the exact domain of your player.
 
 This is a list of how to accomplish the above operations in some web server.
 
+## Nginx
+
+In a file in the nginx configuration directory, usually /etc/nginx/conf.d create a new file containing
+
+```
+add_header 'Access-Control-Allow-Origin' '*';
+          types {
+	  		application/dash+xml     mpd;
+	  }
+```
+
+
+
 ## Apache
 
 In your htaccess file add the following:
