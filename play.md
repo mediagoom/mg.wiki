@@ -16,7 +16,8 @@ For mpeg-dash you can just use this snipet on your page:
 ...
 <body>
    <div>
-       <video data-dashjs-player autoplay src="[url of your source]" controls></video>
+       <video data-dashjs-player autoplay src="[url of your source]" controls>
+       </video>
    </div>
 </body>
 ```
