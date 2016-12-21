@@ -16,7 +16,19 @@ Instead of an * you can but the exact domain of your player.
 
 This is a list of how to accomplish the above operations in some web server.
 
+## Apache
 
+In your htaccess file add the following:
+
+```
+AddType audio/mp4 .m4a
+AddType video/mp4 .m4v
+AddType application/vnd.ms-sstr+xml .ism
+AddType application/dash+xml .mpd
+AddType video/mp2t .ts
+AddType application/vnd.apple.mpegurl .m3u8
+Header set Access-Control-Allow-Origin *
+```
 
 ## Microsoft IIS
 
