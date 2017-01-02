@@ -63,3 +63,11 @@ cd deps/flavor/
 make
 sudo make install
 ```
+
+Finnaly you can build mg:
+
+```bash
+./bootstrap
+./configure
+make
+```
