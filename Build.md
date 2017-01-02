@@ -34,3 +34,16 @@ msbuild /p:Configuration=Release
 ```
 When msbuild finish you could run some validation test with: `.\mgtest.ps1`
 
+## Build Using Autotools
+
+First of all build libuv:
+
+```bash
+cd deps/libuv/
+./autogen.sh
+./configure
+make
+sudo make install
+make install
+```
+
