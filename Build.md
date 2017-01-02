@@ -46,4 +46,20 @@ make
 sudo make install
 make install
 ```
+Then build AES:
 
+```bash
+cd deps/AES/
+./configure
+make
+sudo make install
+```
+
+Then build flavor:
+
+```bash
+cd deps/flavor/
+./configure
+make
+sudo make install
+```
