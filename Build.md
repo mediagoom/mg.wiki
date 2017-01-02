@@ -64,7 +64,7 @@ make
 sudo make install
 ```
 
-Finnaly you can build mg:
+Finally you can build mg:
 
 ```bash
 ./bootstrap
