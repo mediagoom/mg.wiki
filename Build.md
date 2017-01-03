@@ -20,7 +20,9 @@ In *linux* in the mg/test folder run :
 gyp mgtest.gyp --depth=. -Duv_library=static_library "-Dtarget_arch=x64" -I../deps/libuv/common.gypi
 ```
 If gyp finish without error run:
-`make`
+```bash
+make
+```
 When make end you could run some validation test with:
 ```bash
 env srcdir="$(pwd)" out/Release/mgtest
