@@ -72,4 +72,5 @@ Finally you can build mg:
 ./bootstrap
 ./configure
 make
+make check
 ```
