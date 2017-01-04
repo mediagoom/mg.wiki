@@ -1,16 +1,17 @@
 # Building mg
 mg can be built in Linux or Windows.
 In both cases you can use gyp to build mg. In linux you can also use autotools for building.
+For building mg in linux you need at least gcc 5 or later version since mg uses c++ 11.
 
 ## Get mg
-First of all you need to get the code cloning mg and all submodules.
+First of all you need to get the code cloning mg and all sub-modules.
 
 execute `git clone --recursive https://github.com/mediagoom/mg.git` to get all 
-or execute `git clone https://github.com/mediagoom/mg.git` and then `git submodule update --init --recursive`.
+or execute `git clone https://github.com/mediagoom/mg.git` and then `git sub-module update --init --recursive`.
 
 ## Building using gyp
 If you are in windows the following instruction will assume you are using **powershell** as your shell.
-First check gyp is available. In windows type `get-command gyp' and in bash 'which gyp'. If gyp is not available you have to install it. TODO: point to gyp installation info.
+First check gyp is available. In windows type `get-command gyp' and in bash 'which gyp'. If gyp is not available you have to install it. *TODO*: point to gyp installation info.
 
 Change folder to `cd ./mg/test`.
 
