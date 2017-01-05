@@ -1,0 +1,1 @@
+Your feedback is very important to us. In case you notice any problem or other feedback please send us an email to admin@mediagoom.com or just open an issue. Thank you.
