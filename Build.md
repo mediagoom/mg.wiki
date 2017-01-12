@@ -28,12 +28,21 @@ When make end you could run some validation test with:
 ```bash
 env srcdir="$(pwd)" out/Release/mgtest
 ```
-### Window Build
+### Window Build 32 bit
 In *window* in the mg\test folder run :
 ```powershell
 gyp mgtest.gyp --depth 0 -Duv_library=static_library "-Dtarget_arch=ia32" -I../deps/libuv/common.gypi`
 #then
-msbuild /p:Configuration=Release
+msbuild /p:Configuration=Release /p:Platform=Win32
+```
+When msbuild finish you could run some validation test with: `.\mgtest.ps1`
+
+### Window Build 64 bit
+In *window* in the mg\test folder run :
+```powershell
+gyp mgtest.gyp --depth 0 -Duv_library=static_library "-Dtarget_arch=x64" -I../deps/libuv/common.gypi`
+#then
+msbuild /p:Configuration=Release /p:Platform=x64
 ```
 When msbuild finish you could run some validation test with: `.\mgtest.ps1`
 
