@@ -70,7 +70,7 @@ encode "test" $f 320 512 288
 encode "test" $f 750 1024 576
 encode "test" $f 1200 1280 720
 encode "test" $f 2000 1280 720
-encode "test" $f 3500 1024 576
+encode "test" $f 3500 1024 720
 ```
 
 Once you have your 6 file you can [generate the dash segments using **mg**](./package).
