@@ -7,17 +7,17 @@ The basic command to create each of the needed file should be something similar 
 ###Bash
 ```bash
 ffmpeg -i [input file] -vf "scale=w=1280:h=720" \
--codec:v libx264 -profile:v high -level 31 -b:v 750 \
+-codec:v libx264 -profile:v high -level 31 -b:v 750k \
 -r 25 -g 50 -sc_threshold 0 -x264opts ratetol=0.1 \
--minrate 750 -maxrate 750 -bufsize 750 \
+-minrate 750k -maxrate 750k -bufsize 750k \
 -b:a 96k -codec:a aac -profile:a aac_low -ar 44100 -ac 2 mg_750.mp4
 ```
 ###Powershell
 ```powershell
 ffmpeg -i [input file] -vf "scale=w=1280:h=720" `
--codec:v libx264 -profile:v high -level 31 -b:v 750 `
+-codec:v libx264 -profile:v high -level 31 -b:v 750k `
 -r 25 -g 50 -sc_threshold 0 -x264opts ratetol=0.1 `
--minrate 750 -maxrate 750 -bufsize 750 `
+-minrate 750k -maxrate 750k -bufsize 750k `
 -b:a 96k -codec:a aac -profile:a aac_low -ar 44100 -ac 2 mg_750.mp4
 ```
 In the above command this are the parameter used and their explanation:
