@@ -6,7 +6,7 @@ The basic command to create each of the needed file should be something similar 
 
 ###Bash
 ```bash
-fmpeg -i [input file] -vf "scale=w=1280:h=720" \
+ffmpeg -i [input file] -vf "scale=w=1280:h=720" \
 -codec:v libx264 -profile:v high -level 31 -b:v 750 \
 -r 25 -g 50 -sc_threshold 0 -x264opts ratetol=0.1 \
 -minrate 750 -maxrate 750 -bufsize 750 \
@@ -14,7 +14,7 @@ fmpeg -i [input file] -vf "scale=w=1280:h=720" \
 ```
 ###Powershell
 ```powershell
-fmpeg -i [input file] -vf "scale=w=1280:h=720" `
+ffmpeg -i [input file] -vf "scale=w=1280:h=720" `
 -codec:v libx264 -profile:v high -level 31 -b:v 750 `
 -r 25 -g 50 -sc_threshold 0 -x264opts ratetol=0.1 `
 -minrate 750 -maxrate 750 -bufsize 750 `
