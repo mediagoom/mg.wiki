@@ -4,7 +4,7 @@ The first thing you need is [*ffmpeg*](https://ffmpeg.org/download.html). A free
 
 The basic command to create each of the needed file should be something similar to:
 
-###Bash
+### Bash
 ```bash
 ffmpeg -i [input file] -vf "scale=w=1280:h=720" \
 -codec:v libx264 -profile:v high -level 31 -b:v 750k \
@@ -12,7 +12,7 @@ ffmpeg -i [input file] -vf "scale=w=1280:h=720" \
 -minrate 750k -maxrate 750k -bufsize 750k \
 -b:a 96k -codec:a aac -profile:a aac_low -ar 44100 -ac 2 mg_750.mp4
 ```
-###Powershell
+### Powershell
 ```powershell
 ffmpeg -i [input file] -vf "scale=w=1280:h=720" `
 -codec:v libx264 -profile:v high -level 31 -b:v 750k `
